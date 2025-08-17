@@ -35,3 +35,25 @@ Some example to help you understand the rules:
 
 
 // Solution
+
+function halfIt(s) {
+  // coding and coding
+  if(typeof s !== "string") return ""
+  const obj = s.split("").reduce((a,b)=>{
+    a[b] = (a[b]||0)+1
+    return a
+  },{})
+  
+  for(let key of Object.keys(obj)){
+    if(obj[key]>1) obj[key] =Math.ceil(obj[key]/2)
+  }
+  
+  return s.split("").reduce((acc,curr)=>{
+    if(obj[curr] > 0) {
+      acc.push(curr)
+      obj[curr]-=1
+    }
+    return acc
+  },[]).join("")
+}
+

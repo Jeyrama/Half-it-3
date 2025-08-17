@@ -32,3 +32,6 @@ Some example to help you understand the rules:
   halfIt(null)=""
   halfIt(undefined)=""
 */
+
+
+// Solution

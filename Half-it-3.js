@@ -58,3 +58,13 @@ function halfIt(s) {
 }
 
 // or
+
+function halfIt(s){
+  if (typeof s!="string") return "";
+  r=""; 
+  for (i=0;i<s.length;i++) {
+     if (s[i]!='\t') r+=s[i];
+     if ((p=s.lastIndexOf(s[i]))>i) s=s.substr(0,p)+"\t"+s.substr(p+1);
+  }
+  return r
+}

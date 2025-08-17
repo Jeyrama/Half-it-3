@@ -57,3 +57,4 @@ function halfIt(s) {
   },[]).join("")
 }
 
+// or
